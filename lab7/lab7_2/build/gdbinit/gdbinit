@@ -1,0 +1,2 @@
+source /home/lucas/esp/lab7/lab7_2/build/gdbinit/symbols
+source /home/lucas/esp/lab7/lab7_2/build/gdbinit/connect
